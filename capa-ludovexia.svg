@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title">
+  <title id="title">Portal neon entre mundos de fantasia</title>
+  <defs>
+    <linearGradient id="sky" x2="0.9" y2="1">
+      <stop stop-color="#0b0b16"/><stop offset=".55" stop-color="#211347"/><stop offset="1" stop-color="#092d42"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#8b5cf6" stop-opacity=".65"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="1" y2="1">
+      <stop stop-color="#00d9ff"/><stop offset=".48" stop-color="#c084fc"/><stop offset="1" stop-color="#00d9ff"/>
+    </linearGradient>
+    <linearGradient id="land" x2="0" y2="1">
+      <stop stop-color="#56308b"/><stop offset="1" stop-color="#15112c"/>
+    </linearGradient>
+    <clipPath id="portal"><ellipse cx="857" cy="212" rx="91" ry="151"/></clipPath>
+    <filter id="glow" x="-60%" y="-40%" width="220%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <pattern id="stars" width="137" height="101" patternUnits="userSpaceOnUse">
+      <g fill="#ddd6fe"><circle cx="13" cy="19" r="1.5"/><circle cx="63" cy="46" r="1"/><circle cx="112" cy="12" r="1.4"/><circle cx="91" cy="83" r="1"/></g>
+      <circle cx="34" cy="76" r="1.5" fill="#00d9ff"/>
+    </pattern>
+    <g id="pine">
+      <path d="M0 0 -13 25 -7 24 -19 44 -9 42 -24 61 24 61 9 42 19 44 7 24 13 25Z" fill="#10172f"/>
+      <path d="M0 0 0 60 24 61 9 42 19 44 7 24 13 25Z" fill="#19314b"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v440H0z"/>
+  <ellipse cx="860" cy="215" rx="330" ry="245" fill="url(#haze)"/>
+  <path fill="url(#stars)" d="M0 0h1200v330H0z" opacity=".8"/>
+  <g fill="#bfa4ff">
+    <path d="M735 42l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+    <path d="M1051 54l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  </g>
+  <path d="M410 311 505 219 551 260 626 169 682 235 738 190 811 282 904 203 969 251 1055 153 1113 224 1165 190 1200 226V440H410Z" fill="#302052"/>
+  <path d="m551 260 75-91 56 66-51-37-20 26-13-5z m418-9 86-98 58 71-55-41-23 32-17-6z" fill="#7960af"/>
+  <path d="M433 330 531 267 587 292 670 243 754 299 839 249 930 281 1010 232 1078 280 1158 246 1200 267V440H433Z" fill="#242047"/>
+  <g clip-path="url(#portal)">
+    <path fill="#442780" d="M754 50h210v325H754z"/>
+    <circle cx="889" cy="125" r="37" fill="#f5c6ff"/>
+    <path d="M746 254 802 170 841 224 873 185 960 259V380H746Z" fill="#7464bd"/>
+    <path d="M744 267 803 203 840 240 878 212 965 267V380H744Z" fill="#302e73"/>
+    <path d="M744 290 790 251 829 270 875 243 969 289V380H744Z" fill="#164a66"/>
+    <path d="M854 260 837 285 875 305 829 331 804 376H916L883 335 912 308 861 282Z" fill="#5be5ef" opacity=".8"/>
+    <g fill="#18314e"><path d="M775 240l-13 32h8l-14 25h38l-13-25h8zM805 250l-12 29h6l-12 24h36l-12-24h6zM933 240l-15 36h8l-15 29h44l-15-29h8z"/></g>
+  </g>
+  <ellipse cx="857" cy="212" rx="100" ry="160" fill="none" stroke="#a56dff" stroke-width="19" filter="url(#glow)"/>
+  <ellipse cx="857" cy="212" rx="98" ry="158" fill="none" stroke="#34245d" stroke-width="14"/>
+  <ellipse cx="857" cy="212" rx="94" ry="154" fill="none" stroke="url(#rim)" stroke-width="5"/>
+  <ellipse cx="857" cy="212" rx="88" ry="148" fill="none" stroke="#e9d5ff" stroke-width="1.5" opacity=".8"/>
+  <path d="M684 384 771 363 808 368 857 360 913 369 958 364 1037 390 1098 440H628Z" fill="url(#land)"/>
+  <path d="m770 365 38 5 49-8 56 9 46-5" fill="none" stroke="#00d9ff" stroke-width="2" opacity=".7"/>
+  <g opacity=".95">
+    <use href="#pine" transform="translate(559 277) scale(1.1)"/><use href="#pine" transform="translate(604 300) scale(.8)"/>
+    <use href="#pine" transform="translate(656 263) scale(1.3)"/><use href="#pine" transform="translate(710 307) scale(.7)"/>
+    <use href="#pine" transform="translate(1005 277) scale(1.2)"/><use href="#pine" transform="translate(1065 250) scale(1.7)"/>
+    <use href="#pine" transform="translate(1131 281) scale(1.3)"/><use href="#pine" transform="translate(1180 247) scale(1.8)"/>
+  </g>
+  <path d="M0 396Q170 369 320 402T590 392Q700 369 773 397L682 440H0Z" fill="#111126"/>
+  <path d="M945 404q110-41 255-28v64H997Z" fill="#111126"/>
+  <path d="M660 418l100-29m190 16 75 19m-190-36-12 52" stroke="#8061c8" stroke-width="1" opacity=".55" fill="none"/>
+</svg>
